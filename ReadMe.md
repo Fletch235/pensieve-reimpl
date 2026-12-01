@@ -1,7 +1,7 @@
 <!-- project-header: one-line summary used by D:\INDEX.md -->
 > **pensieve-reimpl** — Reimplements Pensieve, RL-based adaptive video bitrate (SIGCOMM 2017)
 >
-> **Stack:** Python · RL · **Status:** paused · **Repo:** [github.com/Fletch235/pensieve-reimpl](https://github.com/Fletch235/pensieve-reimpl)
+> **Stack:** Python · RL · **Status:** done · **Repo:** [github.com/Fletch235/pensieve-reimpl](https://github.com/Fletch235/pensieve-reimpl)
 
 # Pensieve: Neural Adaptive Video Streaming
 
